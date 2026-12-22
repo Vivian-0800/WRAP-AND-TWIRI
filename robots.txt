@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://Vivian-0800.github.io/wrap-and-twiri/sitemap.xml

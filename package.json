@@ -1,0 +1,19 @@
+{
+  "name": "wrap and twiri",
+  "version": "1.0.0",
+  "description": "starter template for bootsrap websites",
+  "keywords": [],
+  "license": "MIT",
+  "author": "Fabian Okoth",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "sass:build": "sass --no-source-map scss:css",
+    "sass:watch": "sass --no-source-map --watch scss:css"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "bootstrap": "^5.3.9",
+    "sass": "^1.108.2"
+  }
+}

@@ -1,0 +1,26 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- HOMEPAGE -->
+    <url>
+        <loc>https://Vivian-0800.github.io/wrap-and-twiri/</loc>
+    </url>
+
+    <!-- ABOUT PAGE -->
+    <url>
+        <loc>https://Vivian-0800.github.io/wrap-and-twiri/index.html</loc>
+    </url>
+
+    <!-- MENU PAGE -->
+    <url>
+        <loc>https://Vivian-0800.github.io/wrap-and-twiri/menu.html</loc>
+    </url>
+
+    <!-- CONTACT PAGE -->
+    <url>
+        <loc>https://Vivian-0800.github.io/wrap-and-twiri/contact.html</loc>
+    </url>
+
+</urlset>
